@@ -15,6 +15,7 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 | # | Bài toán | Độ khó | Ngôn ngữ | Unit Test | Trạng thái |
 |:---:|---|:---:|:---:|:---:|:---:|
 | 0001 | [Two Sum](problems/0001-two-sum/) | Easy | C# | [xUnit](tests/0001-two-sum/) | Accepted |
+| 0015 | [3Sum](problems/0015-3sum/) | Medium | C# | [xUnit](tests/0015-3sum/) | Accepted |
 | 0020 | [Valid Parentheses](problems/0020-valid-parentheses/) | Easy | C# | [xUnit](tests/0020-valid-parentheses/) | Accepted |
 | 0021 | [Merge Two Sorted Lists](problems/0021-merge-two-sorted-lists/) | Easy | C# | [xUnit](tests/0021-merge-two-sorted-lists/) | Accepted |
 | 0026 | [Remove Duplicates from Sorted Array](problems/0026-remove-duplicates-from-sorted-array/) | Easy | C# | [xUnit](tests/0026-remove-duplicates-from-sorted-array/) | Accepted |
