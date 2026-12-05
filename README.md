@@ -35,6 +35,7 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 | 0153 | [Find Minimum in Rotated Sorted Array](problems/0153-find-minimum-in-rotated-sorted-array/) | Medium | C# | [xUnit](tests/0153-find-minimum-in-rotated-sorted-array/) | Accepted |
 | 0169 | [Majority Element](problems/0169-majority-element/) | Easy | C# | [xUnit](tests/0169-majority-element/) | Accepted |
 | 0191 | [Number of 1 Bits](problems/0191-number-of-1-bits/) | Easy | C# | [xUnit](tests/0191-number-of-1-bits/) | Accepted |
+| 0200 | [Number of Islands](problems/0200-number-of-islands/) | Medium | C# | [xUnit](tests/0200-number-of-islands/) | Accepted |
 | 0206 | [Reverse Linked List](problems/0206-reverse-linked-list/) | Easy | C# | [xUnit](tests/0206-reverse-linked-list/) | Accepted |
 | 0217 | [Contains Duplicate](problems/0217-contains-duplicate/) | Easy | C# | [xUnit](tests/0217-contains-duplicate/) | Accepted |
 | 0226 | [Invert Binary Tree](problems/0226-invert-binary-tree/) | Easy | C# | [xUnit](tests/0226-invert-binary-tree/) | Accepted |
