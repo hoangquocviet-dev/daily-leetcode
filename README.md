@@ -37,6 +37,7 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 | 0191 | [Number of 1 Bits](problems/0191-number-of-1-bits/) | Easy | C# | [xUnit](tests/0191-number-of-1-bits/) | Accepted |
 | 0200 | [Number of Islands](problems/0200-number-of-islands/) | Medium | C# | [xUnit](tests/0200-number-of-islands/) | Accepted |
 | 0206 | [Reverse Linked List](problems/0206-reverse-linked-list/) | Easy | C# | [xUnit](tests/0206-reverse-linked-list/) | Accepted |
+| 0207 | [Course Schedule](problems/0207-course-schedule/) | Medium | C# | [xUnit](tests/0207-course-schedule/) | Accepted |
 | 0217 | [Contains Duplicate](problems/0217-contains-duplicate/) | Easy | C# | [xUnit](tests/0217-contains-duplicate/) | Accepted |
 | 0226 | [Invert Binary Tree](problems/0226-invert-binary-tree/) | Easy | C# | [xUnit](tests/0226-invert-binary-tree/) | Accepted |
 | 0242 | [Valid Anagram](problems/0242-valid-anagram/) | Easy | C# | [xUnit](tests/0242-valid-anagram/) | Accepted |
