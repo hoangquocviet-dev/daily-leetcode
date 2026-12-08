@@ -21,6 +21,7 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 | 0020 | [Valid Parentheses](problems/0020-valid-parentheses/) | Easy | C# | [xUnit](tests/0020-valid-parentheses/) | Accepted |
 | 0021 | [Merge Two Sorted Lists](problems/0021-merge-two-sorted-lists/) | Easy | C# | [xUnit](tests/0021-merge-two-sorted-lists/) | Accepted |
 | 0026 | [Remove Duplicates from Sorted Array](problems/0026-remove-duplicates-from-sorted-array/) | Easy | C# | [xUnit](tests/0026-remove-duplicates-from-sorted-array/) | Accepted |
+| 0033 | [Search in Rotated Sorted Array](problems/0033-search-in-rotated-sorted-array/) | Medium | C# | [xUnit](tests/0033-search-in-rotated-sorted-array/) | Accepted |
 | 0035 | [Search Insert Position](problems/0035-search-insert-position/) | Easy | C# | [xUnit](tests/0035-search-insert-position/) | Accepted |
 | 0053 | [Maximum Subarray](problems/0053-maximum-subarray/) | Medium | C# | [xUnit](tests/0053-maximum-subarray/) | Accepted |
 | 0058 | [Length of Last Word](problems/0058-length-of-last-word/) | Easy | C# | [xUnit](tests/0058-length-of-last-word/) | Accepted |
