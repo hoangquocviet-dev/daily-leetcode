@@ -51,3 +51,4 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 | 0392 | [Is Subsequence](problems/0392-is-subsequence/) | Easy | C# | [xUnit](tests/0392-is-subsequence/) | Accepted |
 | 0462 | [Minimum Moves To Equal Array Elements Ii](problems/0462-minimum-moves-to-equal-array-elements-ii/) | Easy | C# | [xUnit](tests/0462-minimum-moves-to-equal-array-elements-ii/) | Accepted |
 | 0704 | [Binary Search](problems/0704-binary-search/) | Easy | C# | [xUnit](tests/0704-binary-search/) | Accepted |
+| 0739 | [Daily Temperatures](problems/0739-daily-temperatures/) | Medium | C# | [xUnit](tests/0739-daily-temperatures/) | Accepted |
