@@ -23,6 +23,7 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 | 0026 | [Remove Duplicates from Sorted Array](problems/0026-remove-duplicates-from-sorted-array/) | Easy | C# | [xUnit](tests/0026-remove-duplicates-from-sorted-array/) | Accepted |
 | 0033 | [Search in Rotated Sorted Array](problems/0033-search-in-rotated-sorted-array/) | Medium | C# | [xUnit](tests/0033-search-in-rotated-sorted-array/) | Accepted |
 | 0035 | [Search Insert Position](problems/0035-search-insert-position/) | Easy | C# | [xUnit](tests/0035-search-insert-position/) | Accepted |
+| 0049 | [Group Anagrams](problems/0049-group-anagrams/) | Medium | C# | [xUnit](tests/0049-group-anagrams/) | Accepted |
 | 0053 | [Maximum Subarray](problems/0053-maximum-subarray/) | Medium | C# | [xUnit](tests/0053-maximum-subarray/) | Accepted |
 | 0057 | [Insert Interval](problems/0057-insert-interval/) | Medium | C# | [xUnit](tests/0057-insert-interval/) | Accepted |
 | 0058 | [Length of Last Word](problems/0058-length-of-last-word/) | Easy | C# | [xUnit](tests/0058-length-of-last-word/) | Accepted |
