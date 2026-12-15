@@ -34,6 +34,7 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 | 0104 | [Maximum Depth of Binary Tree](problems/0104-maximum-depth-of-binary-tree/) | Easy | C# | [xUnit](tests/0104-maximum-depth-of-binary-tree/) | Accepted |
 | 0121 | [Best Time to Buy and Sell Stock](problems/0121-best-time-to-buy-and-sell-stock/) | Easy | C# | [xUnit](tests/0121-best-time-to-buy-and-sell-stock/) | Accepted |
 | 0125 | [Valid Palindrome](problems/0125-valid-palindrome/) | Easy | C# | [xUnit](tests/0125-valid-palindrome/) | Accepted |
+| 0128 | [Longest Consecutive Sequence](problems/0128-longest-consecutive-sequence/) | Medium | C# | [xUnit](tests/0128-longest-consecutive-sequence/) | Accepted |
 | 0136 | [Single Number](problems/0136-single-number/) | Easy | C# | [xUnit](tests/0136-single-number/) | Accepted |
 | 0141 | [Linked List Cycle](problems/0141-linked-list-cycle/) | Easy | C# | [xUnit](tests/0141-linked-list-cycle/) | Accepted |
 | 0153 | [Find Minimum in Rotated Sorted Array](problems/0153-find-minimum-in-rotated-sorted-array/) | Medium | C# | [xUnit](tests/0153-find-minimum-in-rotated-sorted-array/) | Accepted |
