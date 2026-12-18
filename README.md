@@ -20,6 +20,7 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 | 0015 | [3Sum](problems/0015-3sum/) | Medium | C# | [xUnit](tests/0015-3sum/) | Accepted |
 | 0020 | [Valid Parentheses](problems/0020-valid-parentheses/) | Easy | C# | [xUnit](tests/0020-valid-parentheses/) | Accepted |
 | 0021 | [Merge Two Sorted Lists](problems/0021-merge-two-sorted-lists/) | Easy | C# | [xUnit](tests/0021-merge-two-sorted-lists/) | Accepted |
+| 0022 | [Generate Parentheses](problems/0022-generate-parentheses/) | Medium | C# | [xUnit](tests/0022-generate-parentheses/) | Accepted |
 | 0026 | [Remove Duplicates from Sorted Array](problems/0026-remove-duplicates-from-sorted-array/) | Easy | C# | [xUnit](tests/0026-remove-duplicates-from-sorted-array/) | Accepted |
 | 0033 | [Search in Rotated Sorted Array](problems/0033-search-in-rotated-sorted-array/) | Medium | C# | [xUnit](tests/0033-search-in-rotated-sorted-array/) | Accepted |
 | 0035 | [Search Insert Position](problems/0035-search-insert-position/) | Easy | C# | [xUnit](tests/0035-search-insert-position/) | Accepted |
