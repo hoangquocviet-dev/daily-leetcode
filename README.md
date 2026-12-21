@@ -30,6 +30,7 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 | 0058 | [Length of Last Word](problems/0058-length-of-last-word/) | Easy | C# | [xUnit](tests/0058-length-of-last-word/) | Accepted |
 | 0066 | [Plus One](problems/0066-plus-one/) | Easy | C# | [xUnit](tests/0066-plus-one/) | Accepted |
 | 0070 | [Climbing Stairs](problems/0070-climbing-stairs/) | Easy | C# | [xUnit](tests/0070-climbing-stairs/) | Accepted |
+| 0078 | [Subsets](problems/0078-subsets/) | Medium | C# | [xUnit](tests/0078-subsets/) | Accepted |
 | 0100 | [Same Tree](problems/0100-same-tree/) | Easy | C# | [xUnit](tests/0100-same-tree/) | Accepted |
 | 0102 | [Binary Tree Level Order Traversal](problems/0102-binary-tree-level-order-traversal/) | Medium | C# | [xUnit](tests/0102-binary-tree-level-order-traversal/) | Accepted |
 | 0104 | [Maximum Depth of Binary Tree](problems/0104-maximum-depth-of-binary-tree/) | Easy | C# | [xUnit](tests/0104-maximum-depth-of-binary-tree/) | Accepted |
