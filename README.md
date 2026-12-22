@@ -44,6 +44,7 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 | 0191 | [Number of 1 Bits](problems/0191-number-of-1-bits/) | Easy | C# | [xUnit](tests/0191-number-of-1-bits/) | Accepted |
 | 0198 | [House Robber](problems/0198-house-robber/) | Medium | C# | [xUnit](tests/0198-house-robber/) | Accepted |
 | 0200 | [Number of Islands](problems/0200-number-of-islands/) | Medium | C# | [xUnit](tests/0200-number-of-islands/) | Accepted |
+| 0203 | [Remove Linked List Elements](problems/0203-remove-linked-list-elements/) | Easy | C# | [xUnit](tests/0203-remove-linked-list-elements/) | Accepted |
 | 0206 | [Reverse Linked List](problems/0206-reverse-linked-list/) | Easy | C# | [xUnit](tests/0206-reverse-linked-list/) | Accepted |
 | 0207 | [Course Schedule](problems/0207-course-schedule/) | Medium | C# | [xUnit](tests/0207-course-schedule/) | Accepted |
 | 0217 | [Contains Duplicate](problems/0217-contains-duplicate/) | Easy | C# | [xUnit](tests/0217-contains-duplicate/) | Accepted |
