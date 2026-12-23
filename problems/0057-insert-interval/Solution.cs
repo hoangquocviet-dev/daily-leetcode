@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
 
+namespace DailyLeetCode.Problems.P0057;
+
 public class Solution {
     public int[][] Insert(int[][] intervals, int[] newInterval) {
         var result = new List<int[]>();

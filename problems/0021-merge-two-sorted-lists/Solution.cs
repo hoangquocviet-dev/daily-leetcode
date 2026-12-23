@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0021;
+
 public class Solution {
     public ListNode MergeTwoLists(ListNode list1, ListNode list2) {
         ListNode dummy = new ListNode(0);

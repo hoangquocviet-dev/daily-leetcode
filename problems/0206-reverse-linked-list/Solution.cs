@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0206;
+
 public class Solution {
     public ListNode ReverseList(ListNode head) {
         var list = new System.Collections.Generic.List<int>();

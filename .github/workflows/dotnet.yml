@@ -1,0 +1,22 @@
+name: .NET Build & xUnit Tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Restore dependencies
+        run: dotnet restore DailyLeetCode.sln
+      - name: Build
+        run: dotnet build DailyLeetCode.sln --no-restore --configuration Release
+      - name: Run xUnit tests
+        run: dotnet test DailyLeetCode.sln --no-build --configuration Release --verbosity normal

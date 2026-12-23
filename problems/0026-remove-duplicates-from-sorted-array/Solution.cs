@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0026;
+
 public class Solution {
     public int RemoveDuplicates(int[] nums) {
         if (nums.Length == 0) return 0;

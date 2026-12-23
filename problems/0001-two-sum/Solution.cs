@@ -1,5 +1,7 @@
 using System.Collections.Generic;
 
+namespace DailyLeetCode.Problems.P0001;
+
 public class Solution {
     public int[] TwoSum(int[] nums, int target) {
         var map = new Dictionary<int, int>();

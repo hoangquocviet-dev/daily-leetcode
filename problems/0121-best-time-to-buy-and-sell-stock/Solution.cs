@@ -1,5 +1,7 @@
 using System;
 
+namespace DailyLeetCode.Problems.P0121;
+
 public class Solution {
     public int MaxProfit(int[] prices) {
         int minPrice = int.MaxValue;

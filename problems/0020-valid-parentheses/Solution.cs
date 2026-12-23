@@ -1,5 +1,7 @@
 using System.Collections.Generic;
 
+namespace DailyLeetCode.Problems.P0020;
+
 public class Solution {
     public bool IsValid(string s) {
         var stack = new Stack<char>();

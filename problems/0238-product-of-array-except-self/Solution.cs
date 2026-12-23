@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0238;
+
 public class Solution {
     public int[] ProductExceptSelf(int[] nums) {
         int n = nums.Length;

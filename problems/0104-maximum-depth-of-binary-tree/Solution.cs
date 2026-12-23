@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0104;
+
 public class Solution {
     public int MaxDepth(TreeNode root) {
         if (root == null) return 0;

@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0022;
+
 public class Solution {
     public IList<string> GenerateParenthesis(int n) {
         var result = new List<string>();

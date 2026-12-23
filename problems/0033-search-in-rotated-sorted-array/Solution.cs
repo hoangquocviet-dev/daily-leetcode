@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0033;
+
 public class Solution {
     public int Search(int[] nums, int target) {
         int left = 0;

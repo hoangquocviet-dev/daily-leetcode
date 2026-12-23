@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0203;
+
 public class Solution {
     public ListNode RemoveElements(ListNode head, int val) {
         ListNode dummy = new ListNode(0);

@@ -1,5 +1,7 @@
 using System;
 
+namespace DailyLeetCode.Problems.P0011;
+
 public class Solution {
     public int MaxArea(int[] height) {
         int maxArea = 0;

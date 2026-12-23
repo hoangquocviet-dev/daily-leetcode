@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0070;
+
 public class Solution {
     public int ClimbStairs(int n) {
         if (n <= 2) return n;

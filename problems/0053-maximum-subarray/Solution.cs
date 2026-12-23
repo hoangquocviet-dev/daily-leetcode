@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0053;
+
 public class Solution {
     public int MaxSubArray(int[] nums) {
         int maxSoFar = nums[0];

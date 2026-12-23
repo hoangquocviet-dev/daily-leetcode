@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using Xunit;
+using Solution = DailyLeetCode.Problems.P0102.Solution;
 
 namespace DailyLeetCode.Tests {
     public class BinaryTreeLevelOrderTraversalTests {

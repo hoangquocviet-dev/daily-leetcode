@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0153;
+
 public class Solution {
     public int FindMin(int[] nums) {
         int left = 0;

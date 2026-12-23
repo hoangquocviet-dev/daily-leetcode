@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0704;
+
 public class Solution {
     public int Search(int[] nums, int target) {
         int l = 0, r = nums.Length - 1;

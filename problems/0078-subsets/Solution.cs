@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0078;
+
 public class Solution {
     public IList<IList<int>> Subsets(int[] nums) {
         var result = new List<IList<int>>();

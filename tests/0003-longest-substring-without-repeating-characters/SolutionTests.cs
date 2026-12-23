@@ -1,4 +1,5 @@
 using Xunit;
+using Solution = DailyLeetCode.Problems.P0003.Solution;
 
 namespace DailyLeetCode.Tests {
     public class LongestSubstringWithoutRepeatingCharactersTests {

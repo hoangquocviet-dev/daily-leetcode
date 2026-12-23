@@ -1,4 +1,5 @@
 using Xunit;
+using Solution = DailyLeetCode.Problems.P0128.Solution;
 namespace DailyLeetCode.Tests {
     public class LongestConsecutiveTests {
         [Fact]

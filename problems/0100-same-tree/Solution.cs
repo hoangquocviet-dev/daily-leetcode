@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0100;
+
 public class Solution {
     public bool IsSameTree(TreeNode p, TreeNode q) {
         if (p == null && q == null) return true;

@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P1046;
+
 public class Solution {
     public int LastStoneWeight(int[] stones) {
         var pq = new PriorityQueue<int, int>();

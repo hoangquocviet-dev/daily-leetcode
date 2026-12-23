@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0191;
+
 public class Solution {
     public int HammingWeight(int n) {
         int count = 0;

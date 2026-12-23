@@ -1,4 +1,5 @@
 using Xunit;
+using Solution = DailyLeetCode.Problems.P0392.Solution;
 
 namespace DailyLeetCode.Tests;
 

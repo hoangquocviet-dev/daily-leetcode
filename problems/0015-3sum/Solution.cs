@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
 
+namespace DailyLeetCode.Problems.P0015;
+
 public class Solution {
     public IList<IList<int>> ThreeSum(int[] nums) {
         Array.Sort(nums);

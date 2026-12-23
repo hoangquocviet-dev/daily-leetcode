@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0049;
+
 public class Solution {
     public IList<IList<string>> GroupAnagrams(string[] strs) {
         var map = new Dictionary<string, List<string>>();

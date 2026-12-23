@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0198;
+
 public class Solution {
     public int Rob(int[] nums) {
         if (nums == null || nums.Length == 0) return 0;

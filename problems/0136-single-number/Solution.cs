@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0136;
+
 public class Solution {
     public int SingleNumber(int[] nums) {
         int res = 0;

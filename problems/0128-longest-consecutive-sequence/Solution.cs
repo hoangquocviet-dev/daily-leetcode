@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0128;
+
 public class Solution {
     public int LongestConsecutive(int[] nums) {
         var set = new HashSet<int>(nums);

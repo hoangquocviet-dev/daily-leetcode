@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0392;
+
 public class Solution {
     public bool IsSubsequence(string s, string t) {
         int i = 0, j = 0;

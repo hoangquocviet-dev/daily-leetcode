@@ -1,5 +1,7 @@
 using System.Collections.Generic;
 
+namespace DailyLeetCode.Problems.P0207;
+
 public class Solution {
     public bool CanFinish(int numCourses, int[][] prerequisites) {
         List<int>[] adj = new List<int>[numCourses];

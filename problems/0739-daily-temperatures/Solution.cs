@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0739;
+
 public class Solution {
     public int[] DailyTemperatures(int[] temperatures) {
         int n = temperatures.Length;

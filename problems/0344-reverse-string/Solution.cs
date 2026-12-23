@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0344;
+
 public class Solution {
     public void ReverseString(char[] s) {
         int l = 0, r = s.Length - 1;

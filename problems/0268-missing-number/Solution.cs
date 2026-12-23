@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0268;
+
 public class Solution {
     public int MissingNumber(int[] nums) {
         int n = nums.Length;

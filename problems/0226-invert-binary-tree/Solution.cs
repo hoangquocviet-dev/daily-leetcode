@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0226;
+
 public class Solution {
     public TreeNode InvertTree(TreeNode root) {
         if (root == null) return null;

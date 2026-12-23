@@ -5,3 +5,17 @@ __pycache__/
 .pytest_cache/
 .vscode/
 .idea/
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esults/
+.vs/
+*.user
+*.suo
+.env.*
+*.bak*
+*.tmp*
+*.log
+
+bin/
+obj/
+

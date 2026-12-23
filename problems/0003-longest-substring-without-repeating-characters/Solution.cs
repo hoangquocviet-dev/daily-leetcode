@@ -1,5 +1,7 @@
 using System;
 
+namespace DailyLeetCode.Problems.P0003;
+
 public class Solution {
     public int LengthOfLongestSubstring(string s) {
         int[] lastSeen = new int[128];

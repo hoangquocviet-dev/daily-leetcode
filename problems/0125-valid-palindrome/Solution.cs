@@ -1,3 +1,5 @@
+namespace DailyLeetCode.Problems.P0125;
+
 public class Solution {
     public bool IsPalindrome(string s) {
         int l = 0, r = s.Length - 1;

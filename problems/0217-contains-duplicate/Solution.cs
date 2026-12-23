@@ -1,5 +1,7 @@
 using System.Collections.Generic;
 
+namespace DailyLeetCode.Problems.P0217;
+
 public class Solution {
     public bool ContainsDuplicate(int[] nums) {
         var seen = new HashSet<int>();
