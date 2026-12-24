@@ -57,6 +57,7 @@ dotnet test DailyLeetCode.sln --configuration Release
 | 0344 | [Reverse String](problems/0344-reverse-string/) | Easy | C# | [xUnit](tests/0344-reverse-string/) | Accepted |
 | 0392 | [Is Subsequence](problems/0392-is-subsequence/) | Easy | C# | [xUnit](tests/0392-is-subsequence/) | Accepted |
 | 0462 | [Minimum Moves To Equal Array Elements Ii](problems/0462-minimum-moves-to-equal-array-elements-ii/) | Easy | C# | [xUnit](tests/0462-minimum-moves-to-equal-array-elements-ii/) | Accepted |
+| 0703 | [Kth Largest Element in a Stream](problems/0703-kth-largest-element-in-a-stream/) | Easy | C# | [xUnit](tests/0703-kth-largest-element-in-a-stream/) | Accepted |
 | 0704 | [Binary Search](problems/0704-binary-search/) | Easy | C# | [xUnit](tests/0704-binary-search/) | Accepted |
 | 0739 | [Daily Temperatures](problems/0739-daily-temperatures/) | Medium | C# | [xUnit](tests/0739-daily-temperatures/) | Accepted |
 | 1046 | [Last Stone Weight](problems/1046-last-stone-weight/) | Easy | C# | [xUnit](tests/1046-last-stone-weight/) | Accepted |
