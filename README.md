@@ -1,8 +1,8 @@
-# 🚀 LeetCode Daily Practice
+# LeetCode Daily Practice
 
 Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngày bằng C# (.NET) kèm bộ kiểm thử xUnit thực thi được và GitHub Actions CI.
 
-## 🛠️ Công nghệ & Kiểm thử
+## Công nghệ & Kiểm thử
 - **Ngôn ngữ chính:** C# (.NET 10)
 - **Kiểm thử tự động:** xUnit Test Suite (`dotnet test DailyLeetCode.sln`)
 - **CI:** GitHub Actions tự động chạy `dotnet build` & `dotnet test` trên mỗi Push / Pull Request
@@ -11,7 +11,7 @@ Repository theo dõi quá trình luyện tập thuật toán LeetCode hàng ngà
 dotnet test DailyLeetCode.sln --configuration Release
 ```
 
-## 📚 Danh sách bài tập đã giải (Solutions)
+## Danh sách bài tập đã giải (Solutions)
 
 | # | Bài toán | Độ khó | Ngôn ngữ | Unit Test | Trạng thái |
 |:---:|---|:---:|:---:|:---:|:---:|
