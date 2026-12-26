@@ -40,6 +40,7 @@ dotnet test DailyLeetCode.sln --configuration Release
 | 0128 | [Longest Consecutive Sequence](problems/0128-longest-consecutive-sequence/) | Medium | C# | [xUnit](tests/0128-longest-consecutive-sequence/) | Accepted |
 | 0136 | [Single Number](problems/0136-single-number/) | Easy | C# | [xUnit](tests/0136-single-number/) | Accepted |
 | 0141 | [Linked List Cycle](problems/0141-linked-list-cycle/) | Easy | C# | [xUnit](tests/0141-linked-list-cycle/) | Accepted |
+| 0142 | [Linked List Cycle II](problems/0142-linked-list-cycle-ii/) | Medium | C# | [xUnit](tests/0142-linked-list-cycle-ii/) | Accepted |
 | 0153 | [Find Minimum in Rotated Sorted Array](problems/0153-find-minimum-in-rotated-sorted-array/) | Medium | C# | [xUnit](tests/0153-find-minimum-in-rotated-sorted-array/) | Accepted |
 | 0169 | [Majority Element](problems/0169-majority-element/) | Easy | C# | [xUnit](tests/0169-majority-element/) | Accepted |
 | 0191 | [Number of 1 Bits](problems/0191-number-of-1-bits/) | Easy | C# | [xUnit](tests/0191-number-of-1-bits/) | Accepted |
