@@ -36,6 +36,7 @@ dotnet test DailyLeetCode.sln --configuration Release
 | 0101 | [Symmetric Tree](problems/0101-symmetric-tree/) | Easy | C# | [xUnit](tests/0101-symmetric-tree/) | Accepted |
 | 0102 | [Binary Tree Level Order Traversal](problems/0102-binary-tree-level-order-traversal/) | Medium | C# | [xUnit](tests/0102-binary-tree-level-order-traversal/) | Accepted |
 | 0104 | [Maximum Depth of Binary Tree](problems/0104-maximum-depth-of-binary-tree/) | Easy | C# | [xUnit](tests/0104-maximum-depth-of-binary-tree/) | Accepted |
+| 0105 | [Construct Binary Tree from Preorder and Inorder Traversal](problems/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | C# | [xUnit](tests/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Accepted |
 | 0121 | [Best Time to Buy and Sell Stock](problems/0121-best-time-to-buy-and-sell-stock/) | Easy | C# | [xUnit](tests/0121-best-time-to-buy-and-sell-stock/) | Accepted |
 | 0125 | [Valid Palindrome](problems/0125-valid-palindrome/) | Easy | C# | [xUnit](tests/0125-valid-palindrome/) | Accepted |
 | 0128 | [Longest Consecutive Sequence](problems/0128-longest-consecutive-sequence/) | Medium | C# | [xUnit](tests/0128-longest-consecutive-sequence/) | Accepted |
