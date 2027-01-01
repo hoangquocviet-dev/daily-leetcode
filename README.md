@@ -31,6 +31,7 @@ dotnet test DailyLeetCode.sln --configuration Release
 | 0058 | [Length of Last Word](problems/0058-length-of-last-word/) | Easy | C# | [xUnit](tests/0058-length-of-last-word/) | Accepted |
 | 0066 | [Plus One](problems/0066-plus-one/) | Easy | C# | [xUnit](tests/0066-plus-one/) | Accepted |
 | 0070 | [Climbing Stairs](problems/0070-climbing-stairs/) | Easy | C# | [xUnit](tests/0070-climbing-stairs/) | Accepted |
+| 0075 | [Sort Colors](problems/0075-sort-colors/) | Medium | C# | [xUnit](tests/0075-sort-colors/) | Accepted |
 | 0078 | [Subsets](problems/0078-subsets/) | Medium | C# | [xUnit](tests/0078-subsets/) | Accepted |
 | 0100 | [Same Tree](problems/0100-same-tree/) | Easy | C# | [xUnit](tests/0100-same-tree/) | Accepted |
 | 0101 | [Symmetric Tree](problems/0101-symmetric-tree/) | Easy | C# | [xUnit](tests/0101-symmetric-tree/) | Accepted |
