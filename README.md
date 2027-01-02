@@ -42,6 +42,7 @@ dotnet test DailyLeetCode.sln --configuration Release
 | 0125 | [Valid Palindrome](problems/0125-valid-palindrome/) | Easy | C# | [xUnit](tests/0125-valid-palindrome/) | Accepted |
 | 0128 | [Longest Consecutive Sequence](problems/0128-longest-consecutive-sequence/) | Medium | C# | [xUnit](tests/0128-longest-consecutive-sequence/) | Accepted |
 | 0136 | [Single Number](problems/0136-single-number/) | Easy | C# | [xUnit](tests/0136-single-number/) | Accepted |
+| 0139 | [Word Break](problems/0139-word-break/) | Medium | C# | [xUnit](tests/0139-word-break/) | Accepted |
 | 0141 | [Linked List Cycle](problems/0141-linked-list-cycle/) | Easy | C# | [xUnit](tests/0141-linked-list-cycle/) | Accepted |
 | 0142 | [Linked List Cycle II](problems/0142-linked-list-cycle-ii/) | Medium | C# | [xUnit](tests/0142-linked-list-cycle-ii/) | Accepted |
 | 0153 | [Find Minimum in Rotated Sorted Array](problems/0153-find-minimum-in-rotated-sorted-array/) | Medium | C# | [xUnit](tests/0153-find-minimum-in-rotated-sorted-array/) | Accepted |
